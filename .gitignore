@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+venv/
+ENV/
+env/
+.odoo/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+**/Dockerfile
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Secrets
+.env
+
+# Python bytecode cache
+.pytest_cache/
